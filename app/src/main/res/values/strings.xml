@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AndroidKotlinApp</string>
+    <string name="initial_counter_value">0</string>
+    <string name="button_add_number">Add Number</string>
+    <string name="button_subtract_number">Subtract Number</string>
+    <string name="button_reset_number">Reset Number</string>
+</resources>
